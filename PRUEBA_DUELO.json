@@ -1,0 +1,10 @@
+{
+  "seconds": 30.483333333333334,
+  "hp": 94,
+  "bossHP": 0,
+  "phase": 2,
+  "victory": true,
+  "hitsTaken": 4,
+  "state": "play",
+  "method": "Encounter initialized via test harness. During duel: simulated keyboard only; normal HP, healing, damage, cooldowns. No teleport or immunity during fight."
+}

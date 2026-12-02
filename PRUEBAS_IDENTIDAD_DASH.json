@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "name": "Air dash is distinct and consumes charge",
+      "pass": true
+    },
+    {
+      "name": "Air dash suspends gravity and moves horizontally",
+      "pass": true
+    },
+    {
+      "name": "Dash direction stays fixed",
+      "pass": true
+    },
+    {
+      "name": "Gravity resumes after dash",
+      "pass": true
+    },
+    {
+      "name": "Second air dash blocked until landing",
+      "pass": true
+    },
+    {
+      "name": "Landing restores air dash",
+      "pass": true
+    },
+    {
+      "name": "Ground dash remains separate",
+      "pass": true
+    },
+    {
+      "name": "Respawn resets dash state",
+      "pass": true
+    },
+    {
+      "name": "Only new protagonist sheets rendered",
+      "pass": true
+    },
+    {
+      "name": "Movement combat and action sheets actually used",
+      "pass": true
+    },
+    {
+      "name": "Boss poses have more source pixels per cell",
+      "pass": true
+    }
+  ],
+  "sources": [
+    "hero_locomotion_v2.png",
+    "hero_movement_v2.png",
+    "hero_actions_v2.png",
+    "hero_combat_v2.png"
+  ],
+  "boss": {
+    "width": 1774,
+    "height": 887
+  }
+}

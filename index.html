@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <title>Ashen Oath — DEMO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside id="story" class="hidden" aria-live="polite"><div><strong id="storyTitle"></strong><p id="storyText"></p></div><button id="skipStory">OMITIR · ENTER</button></aside><main id="app" aria-label="Ashen Oath">
+    <canvas id="game" aria-label="Escenario de plataformas de Ashen Oath"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="hud">
+      <div class="brand"><span class="sigil">✧</span><div><strong>ASHEN OATH</strong><small>THE LAST WARDEN · DEMO</small></div></div>
+      <div class="location" id="location">I  ·  THE FORGOTTEN GATE</div>
+      <div class="hud-right"><span id="fps" title="Fotogramas por segundo">60 FPS</span><button type="button" id="soundButton" aria-label="Silenciar sonido" title="Sonido ambiente (M)">♫ ON</button><button type="button" id="pauseButton" aria-label="Pausar o reanudar">Ⅱ</button></div>
+    </div>
+    <div class="journey"><span id="chapterNumber">01 / 03</span><div class="journey-track"><div class="journey-fill" id="progressFill"></div></div><span>EL JURAMENTO</span></div>
+    <div class="bottom-hud"><div class="life"><small>VITALIDAD <span id="hpNumber">100 / 100</span></small><div class="life-track"><div class="life-fill" id="hpFill"></div></div></div><div class="relic-counter" id="relicCounter">RELIQUIAS 0 / 3</div><div class="flasks" id="flasks">✦ ✦ <small>CURACIONES</small></div><div class="keys">A/D MOVER · ESPACIO SALTAR · J COMBO / AÉREO · L FUERTE · K/SHIFT ESQUIVAR · E CURAR · F RECOGER · G GRÁFICOS · M SONIDO · ESC PAUSA</div></div>
+    <div id="bossPanel" class="boss-panel hidden"><div class="boss-title">THE LAST WARDEN</div><div id="bossPhase"></div><div class="boss-track"><div id="bossHealth"></div></div></div><div class="enemy-label" id="enemyLabel" aria-live="off"></div><div class="toast" id="toast" aria-live="polite"></div>
+    <div class="overlay" id="menu">
+      <div class="ornament">✦ &nbsp; THE ASHES REMEMBER &nbsp; ✦</div>
+      <h1>ASHEN<br><span>OATH</span></h1>
+      <p class="subtitle">EL JURAMENTO DE LAS CENIZAS</p>
+      <div class="separator"><span class="gem">✦</span></div>
+      <p class="intro">Un reino consumido por las cenizas.<br>Tres reliquias guardan su memoria.<br>Un último custodio protege el final.</p>
+      <button class="primary" id="startButton">INICIAR EL JURAMENTO <span>→</span></button>
+      <button class="primary hidden" id="continueButton">CONTINUAR JURAMENTO →</button><button class="secondary" id="helpButton">CONTROLES</button>
+      <small class="version">DEMO · THE LAST WARDEN · TRES RELIQUIAS · UN ÚLTIMO JURAMENTO</small>
+    </div>
+    <div class="overlay hidden" id="help"><div class="panel"><div class="ornament">MANUAL DEL VIAJERO</div><h2>CONTROLES</h2><div class="control-list"><div><kbd>A</kbd><kbd>D</kbd><span>Moverse</span></div><div><kbd>←</kbd><kbd>→</kbd><span>También moverse</span></div><div><kbd>ESPACIO</kbd><span>Saltar (altura variable)</span></div><div><kbd>SHIFT</kbd><kbd>K</kbd><span>Esquiva en suelo / dash aéreo (una vez por salto)</span></div><div><kbd>J</kbd><span>En suelo: combo de tres; en carrera: corte en movimiento. En aire: dos cortes alternos</span></div><div><kbd>L</kbd><span>En suelo: golpe fuerte. En aire: caída de espada con impacto al aterrizar</span></div><div><kbd>E</kbd><span>Curarse (2 cargas)</span></div><div><kbd>F</kbd><span>Recoger reliquias cerca de ti (3 necesarias)</span></div><div><kbd>G</kbd><span>Cambiar calidad de efectos (cinemático / rendimiento)</span></div><div><kbd>M</kbd><span>Activar / desactivar sonidos y ambiente original</span></div><div><kbd>ESC</kbd><span>Pausar</span></div></div><p>Enter permite omitir el despertar inicial. Escape pausa también las cinemáticas. El dash aéreo se recarga al tocar suelo. Los enemigos normales no tienen barra: observa su reacción al golpe. Reúne las tres reliquias, rompe el sello y derrota a The Last Warden. Salta las ondas, esquiva los tajos y abandona las columnas marcadas. Enfréntate a los guardianes de ceniza. Ataca en el momento justo y esquiva sus golpes. Explora las plataformas para hallar tres reliquias necesarias. Recupérate en los faros. Cada reliquia concede una mejora: esquiva más frecuente, curación de 45 puntos y 4 puntos de vida por enemigo eliminado. Las mejoras se conservan al morir y continuar.</p><button class="primary" id="helpBack">VOLVER</button></div></div>
+    <div class="overlay hidden" id="pause"><div class="panel"><div class="ornament">EL TIEMPO SE DETIENE</div><h2>PAUSA</h2><button class="primary" id="resumeButton">CONTINUAR</button><button class="secondary" id="restartPause">REINICIAR RECORRIDO</button><button class="secondary" id="menuPause">MENÚ PRINCIPAL</button></div></div>
+    <div class="overlay hidden" id="death"><div class="panel"><div class="ornament">EL JURAMENTO SIGUE</div><h2>HAS CAÍDO</h2><p>Las cenizas te reclaman. Conservas tus reliquias. Si has descubierto al Warden, renaces junto a su arena.</p><button class="primary" id="respawnButton">RENACER EN EL FARO</button><button class="secondary" id="menuDeath">MENÚ PRINCIPAL</button></div></div><div class="overlay hidden" id="win"><div class="panel"><div class="ornament">✦ &nbsp; PRIMER JURAMENTO &nbsp; ✦</div><h2>EL JURAMENTO<br>SE CUMPLE</h2><p>The Last Warden ha caído.<br>Las tres reliquias devuelven la memoria al reino.<br>Has completado ASHEN OATH.</p><div class="win-stat" id="winStat"></div><button class="primary" id="restartWin">JUGAR DE NUEVO</button><button class="secondary" id="menuWin">MENÚ PRINCIPAL</button></div></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

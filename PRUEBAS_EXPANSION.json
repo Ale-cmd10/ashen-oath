@@ -1,0 +1,38 @@
+[
+  {
+    "name": "First aerial cut",
+    "pass": true
+  },
+  {
+    "name": "Second aerial cut alternates",
+    "pass": true
+  },
+  {
+    "name": "Air L initiates dive",
+    "pass": true
+  },
+  {
+    "name": "Dive lands and deals 48 once",
+    "pass": true
+  },
+  {
+    "name": "Dive cannot repeatedly hit on ground",
+    "pass": true
+  },
+  {
+    "name": "Six added encounters",
+    "pass": true
+  },
+  {
+    "name": "Variants present in every chapter",
+    "pass": true
+  },
+  {
+    "name": "Fan caster cycles into recovery",
+    "pass": true
+  },
+  {
+    "name": "Expanded final platform ends at 9500",
+    "pass": true
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "results": [
+    {
+      "name": "Intro starts on ground",
+      "pass": true
+    },
+    {
+      "name": "Intro prevents movement",
+      "pass": true
+    },
+    {
+      "name": "Intro can pause",
+      "pass": true
+    },
+    {
+      "name": "Intro ends without falling",
+      "pass": true
+    },
+    {
+      "name": "Running strike uses new sequence",
+      "pass": true
+    },
+    {
+      "name": "Dash active",
+      "pass": true
+    },
+    {
+      "name": "Different damage reactions",
+      "pass": true
+    },
+    {
+      "name": "Boss begins entrance",
+      "pass": true
+    },
+    {
+      "name": "Barrier rises progressively",
+      "pass": true
+    },
+    {
+      "name": "Boss impact occurs once",
+      "pass": true
+    },
+    {
+      "name": "Boss entrance pauses",
+      "pass": true
+    },
+    {
+      "name": "Intro cannot harm player",
+      "pass": true
+    },
+    {
+      "name": "Fight starts after cinematic",
+      "pass": true
+    }
+  ],
+  "reactions": [
+    {
+      "i": 0,
+      "hp": 41,
+      "kind": "bones",
+      "reaction": 0.28333333333333327
+    },
+    {
+      "i": 2,
+      "hp": 81,
+      "kind": "armor",
+      "reaction": 0.15333333333333335
+    },
+    {
+      "i": 8,
+      "hp": 46,
+      "kind": "robe",
+      "reaction": 0.3833333333333333
+    },
+    {
+      "i": 9,
+      "hp": 26,
+      "kind": "beast",
+      "reaction": 0.2533333333333333
+    },
+    {
+      "i": 11,
+      "hp": 54,
+      "kind": "duelist",
+      "reaction": 0.20333333333333334
+    },
+    {
+      "i": 13,
+      "hp": 101,
+      "kind": "heavyArmor",
+      "reaction": 0.10333333333333333
+    }
+  ]
+}

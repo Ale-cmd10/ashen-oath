@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-15",
+  "results": [
+    {
+      "name": "Local index load 39/39 images",
+      "pass": true
+    },
+    {
+      "name": "Real D keyboard movement",
+      "pass": true
+    },
+    {
+      "name": "Real jump input",
+      "pass": true
+    },
+    {
+      "name": "Pause freezes simulation",
+      "pass": true
+    },
+    {
+      "name": "Mute keyboard",
+      "pass": true
+    },
+    {
+      "name": "Low effects keyboard",
+      "pass": true
+    },
+    {
+      "name": "No failed local requests",
+      "pass": true
+    },
+    {
+      "name": "Three relics and boss reachable with continuous physics route (damage immunity)",
+      "pass": true
+    },
+    {
+      "name": "Sword damages enemy once per swing",
+      "pass": true
+    },
+    {
+      "name": "Enemy death and kill count",
+      "pass": true
+    },
+    {
+      "name": "Healing consumes charge",
+      "pass": true
+    },
+    {
+      "name": "Checkpoint II refills",
+      "pass": true
+    },
+    {
+      "name": "Checkpoint III refills",
+      "pass": true
+    },
+    {
+      "name": "Seal blocks without relics",
+      "pass": true
+    },
+    {
+      "name": "All three relics collect through interaction",
+      "pass": true
+    },
+    {
+      "name": "Defeat overlay",
+      "pass": true
+    },
+    {
+      "name": "Respawn keeps relics and checkpoint",
+      "pass": true
+    },
+    {
+      "name": "Boss entry and arena lock",
+      "pass": true
+    },
+    {
+      "name": "Sword damages boss",
+      "pass": true
+    },
+    {
+      "name": "Second phase at half HP",
+      "pass": true
+    },
+    {
+      "name": "Telegraph does not damage early",
+      "pass": true
+    },
+    {
+      "name": "Cleave damages after warning",
+      "pass": true
+    },
+    {
+      "name": "Marked column avoidable by movement",
+      "pass": true
+    },
+    {
+      "name": "Jump avoids ground wave",
+      "pass": true
+    },
+    {
+      "name": "Dodge invulnerability avoids cleave",
+      "pass": true
+    },
+    {
+      "name": "Death resets boss encounter",
+      "pass": true
+    },
+    {
+      "name": "Boss dies after repeated sword hits",
+      "pass": true
+    },
+    {
+      "name": "Victory requires defeated boss",
+      "pass": true
+    },
+    {
+      "name": "Victory restart clears progression",
+      "pass": true
+    },
+    {
+      "name": "Standalone loads all images",
+      "pass": true
+    },
+    {
+      "name": "Continue visible after reload",
+      "pass": true
+    },
+    {
+      "name": "Saved run resumes",
+      "pass": true
+    },
+    {
+      "name": "Held mute key does not toggle repeatedly",
+      "pass": true
+    },
+    {
+      "name": "No JavaScript errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "performance": {
+    "frames": 180,
+    "medianMS": 7,
+    "p95MS": 7.100000000000364,
+    "fps": 142.85714285714286
+  },
+  "method": "Chrome headless; file:// real index and single HTML; instrumented deterministic tests expose state, control positions and time. No unassisted full playthrough; no listening test."
+}
